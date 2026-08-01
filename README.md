@@ -1,6 +1,6 @@
 # Mini Supermarket System
 
-This workspace contains a complete submission package for the **Mini Supermarket System** project.
+This workspace contains a complete package for the **Mini Supermarket System** project.
 
 ## Folder Structure
 
